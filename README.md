@@ -20,4 +20,4 @@ Pages: `/`, `/peterhead`, `/mintlaw`, `/cafe`, `/order`.
 ## Differences from the live site
 
 - Base44 platform scripts are removed (sign-in token hook, page-view logging, demo banner, visitor tracking, analytics), so the copy doesn't depend on Base44's servers.
-- Still loaded from the internet: the Restajet ordering widget on `/order`, and one image on static.wixstatic.com.
+- Every image and font is stored in this repo. The only thing still loaded from the internet is the Restajet ordering widget on `/order`.
